@@ -2,10 +2,14 @@
 title: "Projects"
 ---
 
+::: {.project-card}
 ### [Dashboard for CARE Nigeria EnRiCH](https://mjcrivera.shinyapps.io/data555_dashboard/)
 
-This project was made with R Shinyapps.io
+This project was developed using **R Shiny** and deployed via Shinyapps.io to visualize public health implementation data.
+:::
 
-### [Docker website](https://github.com/mjcrivera/EPI550_final)
+::: {.project-card}
+### [Docker Website & Research Replication](https://github.com/mjcrivera/EPI550_final)
 
-This project was made with R to create a report for the Replication Data for Erectile dysfunction and psychosocial outcomes following priapism treatment: A retrospective study.
+A comprehensive replication study regarding erectile dysfunction and psychosocial outcomes following priapism treatment. This project utilizes **Docker** and **R** to ensure computational reproducibility of the clinical report.
+:::

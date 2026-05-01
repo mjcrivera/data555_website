@@ -1,19 +1,53 @@
-/* Default link color */
-a {
-  color: #2C7BE5;  /* pick your favorite color for links */
-  text-decoration: none;
+/* 1. Global Styles (Body & Typography) */
+body {
+  font-size: 18px; /* Slightly larger for better readability */
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa; /* Subtle light grey background makes white cards pop */
 }
 
-/* Hover state */
+/* 2. Link Styles */
+a {
+  color: #2C7BE5;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
 a:hover {
-  color: #1A5BB8;  /* pick your favorite color for links when mouse hovers */
+  color: #1A5BB8;
   text-decoration: underline;
 }
 
-body {
-  font-size: 16px; 
+/* 3. Project Card Component */
+.project-card {
+    background-color: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 10px;
+    padding: 25px; /* Increased padding for a more professional feel */
+    margin-bottom: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
-a {
-  font-weight: 600; /* Makes the link semi-bold */
+/* Lift effect on hover */
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    border-color: #2C7BE5;
+}
+
+/* Project Titles inside cards */
+.project-card h3 {
+    margin-top: 0;
+    font-size: 2rem; /* Slightly larger heading */
+    color: #2C7BE5;
+}
+
+/* Project Description text */
+.project-card p {
+    color: #555;
+    font-size: 1.5rem;
+    margin-bottom: 0;
 }
