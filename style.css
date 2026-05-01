@@ -1,0 +1,19 @@
+/* Default link color */
+a {
+  color: #2C7BE5;  /* pick your favorite color for links */
+  text-decoration: none;
+}
+
+/* Hover state */
+a:hover {
+  color: #1A5BB8;  /* pick your favorite color for links when mouse hovers */
+  text-decoration: underline;
+}
+
+body {
+  font-size: 16px; 
+}
+
+a {
+  font-weight: 600; /* Makes the link semi-bold */
+}

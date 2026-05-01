@@ -4,6 +4,32 @@ navbar:
   left:
     - text: "Home"
       href: index.html
+      icon: fa-home
     - text: "About"
       href: about.html
+      icon: fa-book-open
+    - text: "Projects"
+      href: projects.html
+      icon: fa-computer
+    - text: "Resume"
+      href: files/Resume.pdf
+      icon: fa-paperclip
+    - text: "Curriculum Vitae"
+      href: files/CV.pdf
+      icon: fa-file
+  right:
+    - text: "Github"
+      href: https://github.com/mjcrivera
+      icon: fa-github
+    - text: "Contact"
+      href: mailto:mjcrivera@yahoo.com
+      icon: fa-envelope
 output_dir: docs
+output:
+  html_document:
+    theme: united
+    css: style.css
+    type: inverse
+    includes: 
+      in_header: header.html
+      

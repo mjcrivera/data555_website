@@ -1,9 +1,22 @@
 ---
-title: "My Website"
+title: ""
 ---
 
-Hello, Website!
+::: columns
+::: {.column width="50%" style="text-align: center;"}
 
-For more information about simple R Markdown websites, please read the documentation at https://yihui.org/rmarkdown/rmarkdown-site.html.
+```{r, echo=FALSE, fig.align='center', out.width='70%'}
+knitr::include_graphics("images/profile.JPG")
+```
 
-Please also note that simple R Markdown sites are _not_ based on **blogdown**. They are probably good for websites with only a few Rmd documents. For larger-scale and more sophisticated websites (such as blogs), you may want to use **blogdown** instead: https://github.com/rstudio/blogdown.
+## Monica Rivera
+:::
+
+::: {.column width="50%" style="text-align: left;"}
+
+Hello! Welcome to my personal webpage.
+Click on this [link](https://www.linkedin.com/in/mjcrivera/) to learn a little bit more about me.
+
+I am a recent Master of Public Health in Epidemiology graduate, with a certificate in Data Science. I have just concluded my internship at Hemophilia of Georgia, supporting the inner workings of the Southeast Region Hemophilia Network and utilization of the federal 340B Drug Pricing Program. Presently, looking for full-time roles like Data Analyst and similar positions in healthcare, tech, academia, government, nonprofit, and the private sector. I bring over four years of work experience across research, health policy, and program management.
+
+:::
