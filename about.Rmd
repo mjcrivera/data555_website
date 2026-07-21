@@ -2,7 +2,7 @@
 title: "About Me"
 ---
 
-__Public Health Professional | Data Analytics & Operational Strategy__
+**Public Health Professional | Data Analytics & Operational Strategy**
 
 Versatile Public Health professional with a diverse operational background spanning healthcare, technology, and academia. I specialize in bridging the gap between clinical operations and data-driven strategy, leveraging cross-disciplinary expertise—from financial accounting and HR to advanced statistical programming in R, SAS, and Python—to deliver actionable insights for complex health challenges.
 
